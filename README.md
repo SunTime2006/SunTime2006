@@ -3,11 +3,13 @@
 
 - 🔭 Cree un bot para Discord llamado [Sunny Bot](https://github.com/SunTime2006/Sunny-Bot-Returns)
 
-- 🌱 Muy pronto crearé un chatbot **En construcción**
+- 🌱 Muy pronto crearé un chatbot llamado ChivoJokes **En construcción**
 
-- 🤝 Muy pronto crearé un juego **En construcción**
+- 🤝 Muy pronto crearé un juego llamado Chivo Adventures **En construcción**
 
-- 💬 Muy pronto crearé un detector de iptvs **En construcción**
+- 💬 Muy pronto crearé un detector de iptvs llamado IPTV06X **En construcción**
+  
+-  🎮Muy pronto crearé un emulador llamado PSNX06 **En construcción**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
