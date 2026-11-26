@@ -1,5 +1,5 @@
 <h1 align="center">Hola soy SunTime</h1>
-<h3 align="center">Desarrollador de sitios web, bots y videojuegos, aprendiendo Python, Godot, JavaScript, CSS, HTML y próximamente Machine Learning. Adoro la tecnología y aprender muchas cosas relacionadas a eso. Soy también gamer, artista y archivista de la televisión</h3>
+<h3 align="center">Desarrollador de sitios web, bots y videojuegos, aprendiendo Python, Godot, JavaScript, CSS, HTML y próximamente Machine Learning. Adoro la tecnología y aprender muchas cosas relacionadas a eso. Soy también gamer, amo el anime, artista y archivista de la televisión</h3>
 
 - 🔭 Cree un bot para Discord llamado [Sunny Bot](https://github.com/SunTime2006/Sunny-Bot-Returns)
 
